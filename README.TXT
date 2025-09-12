@@ -44,6 +44,10 @@ Fix: display.setValue(5);
 
 Part II – clock-display project
 
+## 21. Can you work out why it starts at that particular time?:
+
+It starts at this time because it has yet to be asigned a specific time, therefore nothing should be popping up without any given time.
+
 ## 24. Define a NumberDisplay variable digit:
 NumberDisplay digit = new NumberDisplay(10);
 
