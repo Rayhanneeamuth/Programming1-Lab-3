@@ -19,8 +19,12 @@
 ```java
 private Instructor tutor;
 
-### 10. Error message for:
-NumberDisplay.getValue()
+## 6. What should you do each time you call increment on minutes to decide whether it has rolled over and whether increment should therefore be called on the hours object?
+
+Each time the display rolls over 60 add a one to the hours side to represent a full 60minutes cycle.
+
+## 10. Error message for:
+Error: non-static method getValue() cannot be referenced from a static context
 
 ## 11. Error message for:
 display.setValue(int 5);
