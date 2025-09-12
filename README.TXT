@@ -29,7 +29,9 @@ Error: non-static method getValue() cannot be referenced from a static context
 ## 11. Error message for:
 display.setValue(int 5);
 
-display.setValue(5);
+Error: '.class' expected
+
+Fix: display.setValue(5);
 
 
 ## 16. Both a and b true or both false:
