@@ -133,12 +133,22 @@ Call the `MidiPlayer` object’s `playNote` method with a note parameter `"C"` a
 ## 40.
 Call `playNote` with some different note letters (any of A, B, C, D, E, F or G) and different duration values.
 
-## 41.
-Create a `SimpleTune` object.  
-Its `addNote` method takes the same parameters as the player’s `playNote` method: a note name and a duration.  
-Call its `addNote` method several times and then call its `showNotes` method.  
-What do you see? Could you play
+## 41. Create a `SimpleTune` object.  Its `addNote` method takes the same parameters as the player’s `playNote` method: a notename and a duration.  Call its `addNote` method several times and then call its `showNotes` method.  
+What do you see? Could you play the tune on a piano from this output?
 
+When calling the showNotes method, is displays the designated letter(note) and the duration next to it.
+
+I dont think I'll be able to play the tune on the piano from this output.
+
+## 43. . Can you play the tune more than once by passing the SimpleTune object again to playTune?
+
+No, it isn't possible ad gives us an error message, which is the following:
+
+Note Note@77a8b8a9 is not recognised.
+
+## 45. Look at the source code of the playTune method in class MidiPlayer. Find another example of an external method call and another example of an internal method call.
+
+Another example would be a score board method and callig the internal scores.
 
 ## 51:
 
