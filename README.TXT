@@ -60,6 +60,18 @@ NumberDisplay digit = new NumberDisplay(10);
 ## 25. Rectangle variable:
 Rectangle window = new Rectangle(20, 30); // example lengths
 
+##26. Look at the second constructor in ClockDisplay’s source code. Explain what it does and how it does it?
+
+It is able to do so beacuse of the setTime method which can be manually ajusted to designate a specific time.
+
+##27. Identify the similarities and differences between the two constructors. Why is there no call to updateDisplay in the second constructor, for instance?
+
+Similarities: They both create a new clockDisplay objects, they both have the hours and minutes preset.
+
+Differences: The first clock creates a new clock set to 00:00 calthough the second clock creates a new clock with a specified time by parameters
+
+I think there isnt a call to updateDisplay in the second constructor becasue the time is specified by the parameters(manually) and the first constructor udpates the display because ofthe call method.
+
 ## 28. Two possible method calls:
 
 p1.print("file.pdf", true);
@@ -71,34 +83,32 @@ int code = p1.getStatus(0);
 
 ## Part II: clock-display project
 
-### 29.
-Open the house project from chapter 1 and review the `Picture` class.  
-What types of object are created by the constructor of `Picture`?
+### 29. Open the house project from chapter 1 and review the `Picture` class.  What types of object are created by the constructor of `Picture`?
 
-### 30.
-List all the external method calls that are made in the `draw` method of `Picture` on the `Triangle` object called `roof`.
+The objects created were shapes such as circles, squares and triangles.
 
-### 31.
-Does the `Picture` class contain any internal method calls?
+### 30. List all the external method calls that are made in the `draw` method of `Picture` on the `Triangle` object called `roof`.
+
+### 31. Does the `Picture` class contain any internal method calls?
 
 ### 32.
-What is the result of the expression `(8 % 3)`?  
-In other words, what value remains when 8 is divided by 3?
+What is the result of the expression `(8 % 3)`?  In other words, what value remains when 8 is divided by 3?
+
+The rsult of 8 % 3 is 2 (remainder 2)
 
 ### 33.
-Try out the expression `(8 % 3)` in the Code Pad. Try other numbers.  
-What happens when you use the modulo operator with negative numbers?
+Try out the expression `(8 % 3)` in the Code Pad. Try other numbers.  What happens when you use the modulo operator with negative numbers?
 
-### 34.
-What are all possible results of the expression `(n % 5)`, where `n` is an integer variable?
+When using negative numbers with the modulo operator the answer given is always set to 0.
 
-### 35.
-What are all possible results of the expression `(n % m)`, where `n` and `m` are integer variables?
+### 34. What are all possible results of the expression `(n % 5)`, where `n` is an integer variable?
 
-### 36. Challenge exercise
-Change the clock from a 24-hour clock to a 12-hour clock.  
-Be careful: This is not as easy as it might at first seem. In a 12-hour clock, the hours after midnight and after noon are not shown as `00:30`, but as `12:30`.  
-Thus, the minute display shows values from 0 to 59, while the hour display shows values from 1 to 12!
+[0,4] Those are all the posibilities achiveable with the modulo operator of an intergent value modulo 5.
+
+### 35. What are all possible results of the expression `(n % m)`, where `n` and `m` are integer variables?
+
+[0,1] Those are all the possible results achieveable with the modulo operator of 2 intergent values. 
+
 
 ### 37.
 There are (at least) two ways in which you can make a 12-hour clock.  
@@ -106,6 +116,7 @@ One possibility is to just store hour values from 1 to 12.
 On the other hand, you can simply leave the clock to work internally as a 24-hour clock but change the display string of the clock display to show `4:23` or `4:23pm` when the internal value is `16:23`.  
 Implement both versions. Which option is easier? Which is better? Why?
 
+The easier option is the 24hr clock and i personally think its better, since it is way eaiser to compute and understand for people who are starting to learn time for example: little kids and using the 24 hour clock makes it where they can learn in an easier way.
 
 
 ## Part III: midi-player project
