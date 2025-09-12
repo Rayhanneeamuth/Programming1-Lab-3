@@ -48,6 +48,12 @@ Part II – clock-display project
 
 It starts at this time because it has yet to be asigned a specific time, therefore nothing should be popping up without any given time.
 
+## 23. How many times would you need to call the timeTick method on a newly created ClockDisplay object to make its time reach 01:00? How else could you make it display that time?
+
+To reach to 1 on the left side of the clock we need to call the timeTick method 100x.
+
+I could make it display that time by setting it with a command.
+
 ## 24. Define a NumberDisplay variable digit:
 NumberDisplay digit = new NumberDisplay(10);
 
